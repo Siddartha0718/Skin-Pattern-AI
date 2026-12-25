@@ -1,0 +1,6 @@
+{
+  "name": "DermaClear",
+  "description": "Upload a skin photo for easy-to-understand insights, precautions, care options, and private saved history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
